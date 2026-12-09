@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:wght@700&family=Myriad+Pro:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    font-size: 100%;
+    /* Заголовок з кнопками */
+    font-family: "Myriad Pro", Arial, sans-serif;
+    background-color: #f5f6f7;
+}
+
+.container {
+    width: 100%;
+    max-width: 1280px;
+    background-color: #ffffff;
+    margin: 0 auto;
+}
+
+header {
+    padding-top: 32px;
+    padding-bottom: 35px;
+    width: 100%;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+
+a.menu-link {
+    text-decoration: none;
+    /* кнопки навігації + шрифт */
+    font-family: "Courier New", Courier, monospace;
+    color: #1ba085;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.main-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.text-wrapper {
+    background-color: #f5f6f7;
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 90px;
+}
+
+.text-wrapper h1 {
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #222222;
+    margin-bottom: 30px;
+}
+
+.text-wrapper p {
+    max-width: 1060px;
+    margin: 0 auto 20px auto;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #666666;
+}
+
+.button-link {
+    display: inline-block;
+    margin-top: 24px;
+    padding: 12px 30px;
+    /* Головна кнопка + шрифт */
+    font-family: "Courier New", Courier, monospace;
+    background-color: #1ba085;
+    color: #fff;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-radius: 3px;
+    transition: background-color 0.3s ease;
+}
+
+.button-link:hover {
+    background-color: #14806a;
+}
+
+footer {
+    background-color: #f5f6f7;
+    padding: 30px 112px;
+}
+
+.footer-left {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: bold;
+    color: #222222;
+    font-family: "Courier New", Courier, monospace;
+    letter-spacing: 1px;
+}
+
+.copyright {
+    display: inline-block;
+    float: right;
+    font-size: 12px;
+    font-weight: bold;
+    color: #222222;
+}
+.copyright {
+    font-size: 12px;
+    font-weight: bold;
+    color: #222222;
+}

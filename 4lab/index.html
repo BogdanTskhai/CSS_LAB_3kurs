@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Journey - Sign Up</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="/" class="logo">JOURNEY</a>
+
+    <div class="header-right">
+        <div class="header-icons">
+            <a href="/calculator" class="header-icon-btn icon-calc" aria-label="Calculator"></a>
+            <a href="/messages" class="header-icon-btn icon-messages" aria-label="Messages"></a>
+            <a href="/explore" class="header-icon-btn icon-compass" aria-label="Compass"></a>
+        </div>
+
+        <div class="auth-links">
+            Welcome, <a href="/login" class="log-in-link">Log In</a> or <a href="/signup" class="log-in-link">Sign Up</a>
+        </div>
+    </div>
+</header>
+
+<main class="main-content">
+    <div class="modal">
+        <div class="modal-header">
+            <span class="green-square"></span>
+            <h2>Sign Up</h2>
+            <a href="/login" class="log-in-link">Log In</a>
+        </div>
+
+        <div class="social-buttons">
+            <button type="button" class="btn btn-facebook">
+                <span class="social-icon">f</span>
+                <span class="social-text">Facebook</span>
+            </button>
+            <button type="button" class="btn btn-google">
+                <span class="social-icon">G+</span>
+                <span class="social-text">Google</span>
+            </button>
+        </div>
+
+        <div class="divider">or</div>
+
+        <form action="/register" method="POST">
+            <div class="input-group">
+                <input type="text" name="first_name" placeholder="First Name">
+            </div>
+            <div class="input-group">
+                <input type="text" name="last_name" placeholder="Last Name" required>
+            </div>
+            <div class="input-group">
+                <input type="email" name="email" placeholder="Email" required>
+            </div>
+            <div class="input-group">
+                <input type="password" name="password" placeholder="Choose Password" required>
+            </div>
+            <div class="input-group">
+                <input type="password" name="confirm_password" placeholder="Confirm Password" required>
+            </div>
+
+            <div class="checkbox-container">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">Agree our <a href="/terms">Terms & Conditions</a></label>
+            </div>
+
+            <button type="submit" class="btn-submit">Create Account</button>
+        </form>
+    </div>
+</main>
+
+</body>
+</html>

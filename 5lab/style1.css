@@ -1,0 +1,266 @@
+
+@font-face {
+    font-display: swap; 
+    font-family: 'Arimo';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/arimo-v36-latin-regular.eot'); 
+    src: url('../fonts/arimo-v36-latin-regular.eot?#iefix') format('embedded-opentype'), 
+         url('../fonts/arimo-v36-latin-regular.woff2') format('woff2'), 
+         url('../fonts/arimo-v36-latin-regular.woff') format('woff'), 
+         url('../fonts/arimo-v36-latin-regular.ttf') format('truetype'), 
+         url('../fonts/arimo-v36-latin-regular.svg#Arimo') format('svg'); 
+}
+
+@font-face {
+    font-display: swap; 
+    font-family: 'Arimo';
+    font-style: normal;
+    font-weight: 500;
+    src: url('../fonts/arimo-v36-latin-500.eot'); 
+    src: url('../fonts/arimo-v36-latin-500.eot?#iefix') format('embedded-opentype'), 
+         url('../fonts/arimo-v36-latin-500.woff2') format('woff2'), 
+         url('../fonts/arimo-v36-latin-500.woff') format('woff'), 
+         url('../fonts/arimo-v36-latin-500.ttf') format('truetype'), 
+         url('../fonts/arimo-v36-latin-500.svg#Arimo') format('svg'); 
+}
+
+@font-face {
+    font-display: swap; 
+    font-family: 'Arimo';
+    font-style: normal;
+    font-weight: 600;
+    src: url('../fonts/arimo-v36-latin-600.eot'); 
+    src: url('../fonts/arimo-v36-latin-600.eot?#iefix') format('embedded-opentype'), 
+         url('../fonts/arimo-v36-latin-600.woff2') format('woff2'), 
+         url('../fonts/arimo-v36-latin-600.woff') format('woff'), 
+         url('../fonts/arimo-v36-latin-600.ttf') format('truetype'), 
+         url('../fonts/arimo-v36-latin-600.svg#Arimo') format('svg'); 
+}
+
+@font-face {
+    font-display: swap; 
+    font-family: 'Arimo';
+    font-style: normal;
+    font-weight: 700;
+    src: url('../fonts/arimo-v36-latin-700.eot'); 
+    src: url('../fonts/arimo-v36-latin-700.eot?#iefix') format('embedded-opentype'), 
+         url('../fonts/arimo-v36-latin-700.woff2') format('woff2'), 
+         url('../fonts/arimo-v36-latin-700.woff') format('woff'), 
+         url('../fonts/arimo-v36-latin-700.ttf') format('truetype'), 
+         url('../fonts/arimo-v36-latin-700.svg#Arimo') format('svg'); 
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Arimo', sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+
+.table-wrapper {
+    background-color: #374258;
+    padding: 20px;
+    display: inline-block;
+}
+
+.pricing-table-1 {
+    width: 900px;
+    background-color: #f2f2f2;
+    border-collapse: collapse;
+    text-align: center;
+    box-shadow: -1px -1px 3px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* шапка */
+.title-cell {
+    text-align: center;
+    vertical-align: middle;
+    background-color: #ffffff;
+    border-right: 1px solid #d8d8d8;
+    padding: 20px; 
+}
+
+.choose {
+    font-size: 14px;
+    font-weight: 700;
+    color: #777777;
+    text-transform: uppercase;
+}
+
+.plan {
+    font-size: 22px;
+    font-weight: 700;
+    color: #444444;
+    text-transform: uppercase;
+}
+
+.header-plan {
+    font-size: 18px;
+    font-weight: 700;
+    color: #ffffff;
+    padding: 20px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.standard {
+    background-color: #8cc13f;
+}
+
+.ultimate {
+    background-color: #f04e59;
+}
+
+.premium {
+    background-color: #288b85;
+}
+
+.price-row td {
+    padding: 15px 0;
+    border-bottom: 1px solid #e0e0e0;
+    border-right: 1px solid #e0e0e0;
+    background-color: #ffffff;
+}
+
+.price-row td:last-child {
+    border-right: none;
+}
+
+.price-box {
+    display: inline-flex;
+    align-items: flex-start;
+    color: #555;
+}
+
+.currency {
+    font-size: 60px; 
+    font-weight: 700;
+    line-height: 0.7;   
+}
+
+.amount {
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 0.7;
+}
+
+.cents-period {
+    text-align: left;
+    margin-left: 0px;
+    margin-top: -4px;
+}
+
+.cents {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.period {
+    font-size: 15px;
+    font-weight: 300;
+    color: #999;
+}
+
+tbody td {
+    padding: 15px 15px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #777;
+    border-right: 1px solid #e0e0e0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+tbody td:last-child {
+    border-right: none;
+}
+
+.feature-title {
+    text-align: center;
+    color: #555;
+    font-weight: 700;
+}
+
+.feature-title i {
+    color: #aaa;
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.striped {
+    background-color: #e3e3e3;
+}
+
+.footer-row td {
+    padding: 30px 0;
+    border-right: 1px solid #e0e0e0;
+    background-color: #f2f2f2;
+}
+
+.footer-row td:first-child {
+    background-color: #dddddd;
+}
+
+.footer-row td:last-child {
+    border-right: none;
+}
+
+.center-cell {
+    text-align: center;
+}
+
+.btn {
+    font-family: 'Arimo', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: #fff;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-dark {
+    background-color: #444;
+}
+
+.btn-dark:hover {
+    background-color: #222;
+}
+
+.btn-standard {
+    background-color: #8cc13f;
+}
+
+.btn-standard:hover {
+    background-color: #7ab030;
+}
+
+.btn-ultimate {
+    background-color: #f04e59;
+}
+
+.btn-ultimate:hover {
+    background-color: #d9404b;
+}
+
+.btn-premium {
+    background-color: #288b85;
+}
+
+.btn-premium:hover {
+    background-color: #1e706b;
+}
+
+.pricing-table-1 th, 
+.pricing-table-1 td, 
+.footer-row td {
+    box-shadow: inset -1px -1px 3px rgba(0, 0, 0, 0.08) !important;
+}
