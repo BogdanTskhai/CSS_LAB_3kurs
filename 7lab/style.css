@@ -1,0 +1,86 @@
+html,
+body {
+  height: 100%;
+  margin: 0;}
+
+.page {
+  overflow: hidden;
+  background: #101010;
+  color: #ffd000;
+  font-family: 'Franklin Gothic Medium', sans-serif;
+  font-weight: 700;
+}
+
+.stage {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  perspective: 420px;
+  perspective-origin: 50% 40%;}
+.stage::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 35%;
+  background: linear-gradient(#101010 10%, transparent);
+  pointer-events: none;
+}
+
+.crawl {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: min(94vw, 1200px);
+  margin-left: calc(min(94vw, 1200px) / -2);
+  text-align: center;
+  transform-origin: 50% 100%;
+  transform: rotateX(26deg) translateY(100%);
+  animation: crawl 30s linear infinite;
+}
+
+.crawl__header {
+  margin-bottom: 1.2em;
+}
+
+.crawl__episode {
+  margin: 0 0 0.3em;
+  font-size: clamp(2rem, 5.6vw, 4rem);
+  font-style: italic;
+  letter-spacing: 0.02em;
+}
+
+.crawl__title {
+  margin: 0;
+  font-size: clamp(3rem, 8.8vw, 6.5rem);
+  font-style: italic;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;}
+
+.crawl__paragraph {
+  margin: 0 0 1.4em;
+  font-size: clamp(1.6rem, 4.5vw, 3.2rem);
+  line-height: 1.45;
+  text-align: justify;
+}
+
+@keyframes crawl {
+  from {
+    transform: rotateX(26deg) translateY(100%);
+  }
+  to {
+    transform: rotateX(26deg) translateY(-80%);
+  }
+}
+
+.player228 {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  z-index: 5;
+  max-width: 260px;
+  opacity: 0.6;}
+
+.player228:hover {
+  opacity: 1;
+}
